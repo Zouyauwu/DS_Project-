@@ -1,0 +1,23 @@
+﻿check_type,condition,n_cameras,n_pairs,mean_delta_idx,median_delta_idx,ratio_pct_idx,ratio_pct_car,ratio_pct_moto,median_delta_brightness,wilcoxon_p_pairs
+simpsons_paradox,"UNSTRATIFIED (camera_id, hour) [confounded by wknd mix]",100,986,-0.0318,-0.0382,-2.75,-2.31,-6.51,-0.14,3.463142598571661e-05
+simpsons_paradox,"CONTROLLED (camera_id, hour, is_weekend) [PRIMARY]",100,1216,0.0229,0.0169,2.05,0.81,4.15,-0.13,0.01848230295458846
+simpsons_paradox,CONTROLLED weekday-only (Mon-Fri),100,821,0.01,0.0003,0.82,-0.56,3.23,0.02,0.9627833840197614
+simpsons_paradox,CONTROLLED weekend-only (Sat-Sun),100,395,0.0497,0.071,5.5,4.32,7.3,-0.3,0.00016591167825951873
+threshold_controlled_all,day controlled rain >= 0.1 mm/hr,100,1364,0.0562,0.0467,5.24,3.66,10.34,-0.09,3.5228971479778304e-10
+threshold_controlled_all,day controlled rain >= 0.5 mm/hr,100,1216,0.0229,0.0169,2.05,0.81,4.15,-0.13,0.01848230295458846
+threshold_controlled_all,day controlled rain >= 1 mm/hr,100,1122,-0.0098,-0.0017,-0.88,-0.01,3.76,-0.2,0.4807757419043075
+threshold_controlled_all,day controlled rain >= 2 mm/hr,100,645,-0.0064,0.0,-0.59,0.15,3.77,-0.3,0.9381248741703674
+threshold_weekday_only,weekday controlled rain >= 0.1 mm/hr,100,892,0.0238,0.008,2.0,0.32,5.54,0.08,0.12550142979457482
+threshold_weekday_only,weekday controlled rain >= 0.5 mm/hr,100,821,0.01,0.0003,0.82,-0.56,3.23,0.02,0.9627833840197614
+threshold_weekday_only,weekday controlled rain >= 1 mm/hr,100,682,-0.0369,-0.0203,-3.03,-1.38,2.88,-0.05,0.004719825297660407
+threshold_weekday_only,weekday controlled rain >= 2 mm/hr,100,334,-0.028,-0.0311,-2.4,-1.39,4.02,0.0,0.052411298959388716
+dose_controlled_all,light (0.5-<2 mm) vs dry,100,970,0.0253,0.018,2.19,0.22,3.01,-0.03,0.09160431885720287
+dose_controlled_all,mod/heavy (>=2 mm) vs dry,100,525,0.0026,0.0,0.25,1.69,4.08,-0.2,0.618775099065326
+dose_weekday_only,light (0.5-<2 mm) vs dry,100,766,0.0162,0.0122,1.32,-0.15,1.75,0.01,0.878219026341561
+dose_weekday_only,mod/heavy (>=2 mm) vs dry,100,334,-0.0184,-0.0172,-1.6,-0.75,4.34,-0.08,0.20403901963290305
+light_regime_controlled,"day (07-17, primary)",100,1216,0.0229,0.0169,2.05,0.81,4.15,-0.13,0.01848230295458846
+light_regime_controlled,"twilight (06, 18, secondary)",100,260,0.0426,0.0685,6.61,8.9,10.44,0.9,0.0006920297007667311
+light_regime_controlled,"night (19-21, secondary - glare risk)",100,280,-0.0921,-0.104,-16.69,-17.35,-38.74,-0.87,1.51895258831744e-09
+anomaly_outlier_check,all 100 cameras (controlled),100,1216,0.0229,0.0169,2.05,0.81,4.15,-0.13,0.01848230295458846
+anomaly_outlier_check,excluding metadata anomaly cam 1188 (n=99),99,1206,0.0222,0.0166,1.99,0.79,4.15,-0.14,0.02516951808399186
+anomaly_outlier_check,excluding outlier surge cam 939 (n=99),99,1202,0.0124,0.0163,1.11,0.76,4.15,-0.13,0.03616164810225734

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+    <style>
+      .raw{fill:#eef2f7;stroke:#6b7c93}
+      .step{fill:#2f5d8a;stroke:#1f4366}
+      .out{fill:#e8f4ea;stroke:#4f8a5b}
+      .ext{fill:#fff4e0;stroke:#c08a2e;stroke-dasharray:5 4}
+      .t{font-size:15px;fill:#1d2733}
+      .tw{font-size:15px;fill:#fff;font-weight:bold}
+      .s{font-size:12px;fill:#4a5563}
+      .sw{font-size:12px;fill:#d8e4f0}
+      .h{font-size:13px;fill:#6b7280;font-weight:bold;letter-spacing:1px}
+      line,path.l{stroke:#555;stroke-width:1.6;fill:none}
+    </style>
+  </defs>
+  <text x="30" y="34" font-size="22" font-weight="bold" fill="#1d2733">Data Engineering pipeline (pipeline.py)</text>
+  <text x="30" y="80" class="h">RAW DATA</text>
+  <text x="300" y="80" class="h">PROCESSING STEPS</text>
+  <text x="905" y="80" class="h">OUTPUT TABLES</text>
+
+  <rect class="raw" x="30" y="100" width="220" height="70" rx="8"/>
+  <text class="t" x="45" y="128">cctv_images.zip</text>
+  <text class="s" x="45" y="150">61,319 JPG · 100 cameras</text>
+  <rect class="raw" x="30" y="300" width="220" height="70" rx="8"/>
+  <text class="t" x="45" y="328">cctv_info.csv</text>
+  <text class="s" x="45" y="350">camera names + lat/lon</text>
+
+  <rect class="step" x="300" y="300" width="250" height="70" rx="8"/>
+  <text class="tw" x="315" y="328">1 · clean_cameras</text>
+  <text class="sw" x="315" y="350">fix names, drop IP, check coords</text>
+  <rect class="step" x="300" y="100" width="250" height="70" rx="8"/>
+  <text class="tw" x="315" y="128">2 · detect_vehicles (YOLO11m)</text>
+  <text class="sw" x="315" y="150">blank-frame filter, count 4 types</text>
+  <rect class="step" x="600" y="200" width="250" height="70" rx="8"/>
+  <text class="tw" x="615" y="228">3 · clean_detections</text>
+  <text class="sw" x="615" y="250">dedupe, frozen frames, time features</text>
+  <rect class="step" x="600" y="330" width="250" height="60" rx="8"/>
+  <text class="tw" x="615" y="356">4 · make_label_set</text>
+  <text class="sw" x="615" y="376">90 images for hand counting</text>
+  <rect class="step" x="600" y="420" width="250" height="60" rx="8"/>
+  <text class="tw" x="615" y="446">5 · evaluate · 6 · quality_report</text>
+  <text class="sw" x="615" y="466">YOLO accuracy, data-quality checks</text>
+
+  <rect class="out" x="300" y="410" width="250" height="60" rx="8"/>
+  <text class="t" x="315" y="436">cameras.csv</text>
+  <text class="s" x="315" y="456">1 row per camera</text>
+  <rect class="out" x="905" y="180" width="265" height="60" rx="8"/>
+  <text class="t" x="920" y="206">detections_clean.csv</text>
+  <text class="s" x="920" y="226">1 row per image</text>
+  <rect class="out" x="905" y="260" width="265" height="60" rx="8"/>
+  <text class="t" x="920" y="286">camera_hour.csv</text>
+  <text class="s" x="920" y="306">camera × date × hour, total_index</text>
+  <rect class="ext" x="905" y="350" width="265" height="70" rx="8"/>
+  <text class="t" x="920" y="377">→ Data Science / Dashboard</text>
+  <text class="s" x="920" y="399">joined with weather, OSM (web scraping)</text>
+  <rect class="out" x="905" y="440" width="265" height="50" rx="8"/>
+  <text class="t" x="920" y="470">yolo_accuracy.csv · data_quality.md</text>
+
+  <line x1="250" y1="135" x2="296" y2="135" marker-end="url(#a)"/>
+  <line x1="250" y1="335" x2="296" y2="335" marker-end="url(#a)"/>
+  <path class="l" d="M550,135 H575 V225 H596" marker-end="url(#a)"/>
+  <path class="l" d="M550,335 H575 V245 H596" marker-end="url(#a)"/>
+  <path class="l" d="M425,370 V406" marker-end="url(#a)"/>
+  <path class="l" d="M850,225 H875 V210 H901" marker-end="url(#a)"/>
+  <path class="l" d="M850,245 H890 V290 H901" marker-end="url(#a)"/>
+  <path class="l" d="M725,270 V326" marker-end="url(#a)"/>
+  <path class="l" d="M725,390 V416" marker-end="url(#a)"/>
+  <path class="l" d="M850,450 H870 V465 H901" marker-end="url(#a)"/>
+  <path class="l" d="M1037,320 V346" marker-end="url(#a)"/>
+</svg>

@@ -1,0 +1,101 @@
+﻿camera_id,nearest_highway,road_class,nearest_road_dist_m,nearest_road_name,nearest_rail_m,nearest_rail_name,rail_cnt_500m,bus_stop_cnt_300m,school_cnt_300m,school_cnt_500m,mall_cnt_300m,mall_cnt_500m,commercial_cnt_300m,commercial_cnt_500m,poi_total_300m,poi_total_500m,area_context
+11,primary,Primary Arterial,3.3,Ratchawithi Road,443.5,Victory Monument,1,4,2,2,4,5,11,23,17,30,Transit / Commercial
+18,secondary,Secondary Arterial,5.7,Pradiphat Road,1423.1,Tao Poon,0,8,0,0,0,0,0,0,0,0,Arterial / Residential
+26,secondary,Secondary Arterial,3.4,Mahaisawan Road,1795.2,Talat Phlu,0,2,1,1,0,1,4,9,5,11,School / Institutional
+32,primary,Primary Arterial,3.1,Intharaphithak Road,547.7,Wongwian Yai,0,3,1,3,0,0,1,4,2,7,School / Institutional
+36,primary,Primary Arterial,0.9,,150.4,Talat Phlu,1,6,0,2,3,3,3,6,6,11,Transit / Commercial
+68,secondary,Secondary Arterial,1.2,Worachak Road,619.9,Sam Yot,0,5,2,3,1,5,100,374,103,382,Transit / Commercial
+70,secondary,Secondary Arterial,8.8,Sam Sen Road,1984.6,Sirindhorn,0,7,2,4,5,7,32,88,39,99,Transit / Commercial
+75,secondary,Secondary Arterial,4.1,Ratchadaphisek Road,2012.2,Mae Nam,0,8,0,0,2,6,17,122,19,128,Transit / Commercial
+82,secondary,Secondary Arterial,3.0,Ratchaprarop Road,178.9,Ratchaprarop,1,3,0,1,4,11,24,71,28,83,Transit / Commercial
+88,secondary,Secondary Arterial,0.5,Chan Road,1671.1,Saint Louis,0,0,1,5,3,3,6,20,10,28,Transit / Commercial
+112,tertiary,Collector / Local,2.8,Thiam Ruam Mit Road,475.3,Thailand Cultural Centre,1,2,0,1,6,8,8,14,14,23,Transit / Commercial
+118,secondary,Secondary Arterial,3.2,Sutthisan Winitchai Road,35.9,Sutthisan,1,2,0,0,0,2,7,18,7,20,Transit / Commercial
+119,primary,Primary Arterial,3.7,Ratchadaphisek Road,24.2,Sutthisan,1,2,0,0,0,2,8,19,8,21,Transit / Commercial
+120,tertiary,Collector / Local,4.5,Sutthisan Winitchai Road,41.2,Sutthisan,1,2,0,0,0,2,9,19,9,21,Transit / Commercial
+123,primary,Primary Arterial,0.3,Lat Phrao Road,262.8,Lat Phrao,1,3,0,0,2,2,5,6,7,8,Transit / Commercial
+124,primary,Primary Arterial,6.9,Lat Phrao Road,227.5,Lat Phrao,1,1,0,0,2,2,5,6,7,8,Transit / Commercial
+125,primary,Primary Arterial,3.4,Ratchadaphisek Road,266.8,Lat Phrao,1,3,0,0,2,2,5,6,7,8,Transit / Commercial
+126,primary,Primary Arterial,1.9,Ratchadaphisek Road,470.7,Lat Phrao,1,2,0,0,0,1,2,6,2,7,Transit / Commercial
+127,primary,Primary Arterial,0.7,Ratchadaphisek Road,458.9,Lat Phrao,1,2,0,0,0,1,2,7,2,8,Transit / Commercial
+135,primary,Primary Arterial,0.6,Ratchadaphisek Road,727.5,Phahonyothin 24,0,3,0,0,0,0,0,4,0,4,Arterial / Residential
+136,primary,Primary Arterial,0.7,Lat Phrao Road,665.5,Lat Phrao,0,3,0,0,1,1,5,10,6,11,Mixed Commercial / Urban
+137,primary,Primary Arterial,0.7,Lat Phrao Road,659.6,Lat Phrao,0,3,0,0,1,1,4,9,5,10,Mixed Commercial / Urban
+139,primary,Primary Arterial,3.1,Phahon Yothin Road,197.9,Ha Yaek Lat Phrao,1,4,1,1,3,6,2,16,6,23,Transit / Commercial
+141,secondary,Secondary Arterial,0.4,Vibhavadi Rangsit Road,424.7,Ha Yaek Lat Phrao,1,2,1,1,0,2,14,21,15,24,Transit / Commercial
+150,secondary,Secondary Arterial,1.2,Rama VI Road,699.4,Sam Sen,0,3,1,1,2,5,6,21,9,27,Transit / Commercial
+158,secondary,Secondary Arterial,4.2,Charoen Nakhon Road,1262.7,Wongwian Yai,0,2,2,4,0,0,1,3,3,7,School / Institutional
+169,primary,Primary Arterial,4.3,Wong Sawang Road,1403.9,Bang Pho,0,4,2,3,0,0,9,13,11,16,School / Institutional
+170,primary,Primary Arterial,2.6,Phahon Yothin Road,505.8,Ari,0,3,0,1,1,7,11,35,12,43,Transit / Commercial
+176,primary,Primary Arterial,2.8,Phahon Yothin Road,150.7,Chatuchak Park,1,4,1,1,1,7,3,9,5,17,Transit / Commercial
+177,primary,Primary Arterial,1.3,Kamphaeng Phet 1 Road,152.6,Chatuchak Park,1,4,1,1,1,7,3,9,5,17,Transit / Commercial
+178,primary,Primary Arterial,2.6,Phahon Yothin Road,383.6,Sanam Pao,1,3,0,0,1,1,3,6,4,7,Transit / Commercial
+179,primary,Primary Arterial,3.1,Phahon Yothin Road,390.9,Sanam Pao,1,3,0,0,1,1,3,6,4,7,Transit / Commercial
+186,secondary,Secondary Arterial,5.3,Ratchadaphisek Road,2272.2,Mae Nam,0,6,0,0,4,6,5,15,9,21,Transit / Commercial
+188,primary,Primary Arterial,0.6,Rama III Road,1479.1,Mae Nam,0,4,1,2,0,0,8,145,9,147,Transit / Commercial
+194,primary,Primary Arterial,3.6,Sathon Nuea Road,570.5,Sala Daeng,0,5,2,2,0,6,38,205,40,213,Transit / Commercial
+196,primary,Primary Arterial,4.2,Naradhiwas Rajanagarindra Road,1617.0,Saint Louis,0,4,0,1,1,1,4,14,5,16,School / Institutional
+206,primary,Primary Arterial,0.0,Naradhiwas Rajanagarindra Road,1923.9,Mae Nam,0,8,0,2,0,1,10,136,10,139,Transit / Commercial
+211,primary,Primary Arterial,2.5,Ratchadaphisek Road,458.4,Phra Ram 9,1,2,0,1,2,4,22,61,24,66,Transit / Commercial
+212,primary,Primary Arterial,7.2,Ratchadaphisek Road,239.9,Thailand Cultural Centre,1,2,0,0,6,10,6,18,12,28,Transit / Commercial
+215,primary,Primary Arterial,3.6,Ratchadaphisek Road,661.0,Huai Khwang,0,2,2,2,3,5,8,20,13,27,Transit / Commercial
+219,primary,Primary Arterial,1.4,Ratchadaphisek Road,363.3,Huai Khwang,1,2,2,3,0,1,4,19,6,23,Transit / Commercial
+224,primary,Primary Arterial,2.3,Ratchadaphisek Road,1013.1,Lat Phrao,0,3,0,1,0,0,3,13,3,14,School / Institutional
+225,primary,Primary Arterial,0.7,Ratchadaphisek Road,1006.1,Lat Phrao,0,3,0,1,0,0,3,13,3,14,School / Institutional
+228,tertiary,Collector / Local,14.6,Luang Road,545.1,Wat Mangkon,0,6,2,4,4,8,145,592,151,604,Transit / Commercial
+230,secondary,Secondary Arterial,3.0,Rama V Road,997.1,Sam Sen,0,6,2,5,0,0,2,3,4,8,School / Institutional
+233,secondary,Secondary Arterial,0.5,Rama V Road,907.2,Chitlada,0,1,1,2,0,0,1,2,2,4,School / Institutional
+239,primary,Primary Arterial,0.6,Phaya Thai Road,745.4,National Stadium,0,10,4,16,0,1,5,24,9,41,Transit / Commercial
+250,primary,Primary Arterial,6.4,Phetchaburi Road,286.0,Phetchaburi,1,2,0,3,1,1,5,21,6,25,Transit / Commercial
+251,primary,Primary Arterial,1.1,Phetchaburi Road,629.5,Makkasan,0,4,1,1,0,0,6,40,7,41,Transit / Commercial
+256,primary,Primary Arterial,0.2,Phetchaburi Road,601.4,Makkasan,0,3,0,0,4,9,15,38,19,47,Transit / Commercial
+277,primary,Primary Arterial,22.4,Victory Monument Circle,243.9,Victory Monument,1,8,2,4,4,7,11,29,17,40,Transit / Commercial
+301,secondary,Secondary Arterial,1.2,Nakhon Ratchasima Road,1762.9,Chitlada,0,4,2,3,0,0,4,53,6,56,Transit / Commercial
+332,secondary,Secondary Arterial,0.4,Nakhon Chai Si Road,823.8,Sam Sen,0,6,2,5,1,1,9,15,12,21,Transit / Commercial
+363,tertiary,Collector / Local,3.1,Sukhothai Road,1052.4,Sam Sen,0,2,3,4,0,1,2,13,5,18,School / Institutional
+370,secondary,Secondary Arterial,0.3,Sam Sen Road,1939.5,Sirindhorn,0,10,2,4,6,6,70,96,78,106,Transit / Commercial
+371,secondary,Secondary Arterial,2.8,Krung Kasem Road,1960.1,Sirindhorn,0,10,2,4,6,6,72,96,80,106,Transit / Commercial
+395,secondary,Secondary Arterial,4.1,Bamrung Mueang Road,526.1,Sam Yot,0,8,2,6,2,7,282,623,286,636,Transit / Commercial
+411,tertiary,Collector / Local,0.6,Phra Athit Road,1763.4,Thonburi,0,6,3,5,0,7,24,101,27,113,Transit / Commercial
+412,tertiary,Collector / Local,0.8,Phra Athit Road,1764.6,Thonburi,0,6,3,5,0,7,24,101,27,113,Transit / Commercial
+413,tertiary,Collector / Local,6.9,Tanao Road,801.6,Sam Yot,0,2,2,4,1,6,442,623,445,633,Transit / Commercial
+414,tertiary,Collector / Local,2.5,Saphan Phut Road,582.5,Sanam Chai,0,3,1,4,2,6,3,6,6,16,Transit / Commercial
+432,primary,Primary Arterial,4.5,Rama IV Road,138.0,Sam Yan,1,6,3,9,5,9,49,192,57,210,Transit / Commercial
+500,secondary,Secondary Arterial,0.1,Ratchadamri Road,578.9,Ratchaprarop,0,3,0,1,9,20,14,67,23,88,Transit / Commercial
+529,trunk,Expressway / Trunk,0.8,Borommaratchachonnani Road,3105.9,Sala Thammasop,0,3,0,1,0,2,1,1,1,4,Transit / Commercial
+542,tertiary,Collector / Local,1.6,Sarasin Road,648.7,Ratchadamri,0,4,1,3,1,2,20,49,22,54,Transit / Commercial
+546,secondary,Secondary Arterial,12.6,Phitsanulok Road,1274.7,Chitlada,0,7,3,6,0,1,5,80,8,87,Transit / Commercial
+556,tertiary,Collector / Local,2.4,Sukhothai Road,1355.1,Bang Phlat,0,3,2,4,0,9,10,17,12,30,Transit / Commercial
+569,secondary,Secondary Arterial,1.0,,1551.7,Sam Yot,0,10,0,3,0,2,11,104,11,109,Transit / Commercial
+572,primary,Primary Arterial,1.0,,1833.2,Bang Bamru,0,6,0,2,0,0,0,0,0,2,School / Institutional
+576,secondary,Secondary Arterial,1.4,Phra Sumen Road,1740.2,Sam Yot,0,8,2,6,7,11,61,198,70,215,Transit / Commercial
+595,secondary,Secondary Arterial,4.4,Itsaraphap Road,803.1,Wongwian Yai,0,5,0,1,0,3,1,3,1,7,Transit / Commercial
+599,secondary,Secondary Arterial,1.1,Surasak Road,487.0,Surasak,1,7,1,6,7,14,277,449,285,469,Transit / Commercial
+603,secondary,Secondary Arterial,1.6,Si Lom Road,304.7,Chong Nonsi,1,4,1,2,8,10,88,191,97,203,Transit / Commercial
+604,secondary,Secondary Arterial,3.4,Si Lom Road,324.7,Chong Nonsi,1,5,1,2,8,9,91,189,100,200,Transit / Commercial
+619,secondary,Secondary Arterial,5.3,Henri Dunant Road,287.6,Sala Daeng,3,7,1,6,6,17,67,284,74,307,Transit / Commercial
+630,secondary,Secondary Arterial,0.2,Rama V Road,738.4,Sam Sen,0,7,1,3,0,1,0,6,1,10,School / Institutional
+913,secondary,Secondary Arterial,2.8,Worachak Road,398.4,Sam Yot,1,6,2,5,4,10,14,42,20,57,Transit / Commercial
+915,primary,Primary Arterial,2.6,Intharaphithak Road,242.4,Wongwian Yai,1,6,0,0,5,7,1,5,6,12,Transit / Commercial
+938,primary,Primary Arterial,0.5,,806.3,Ramkhamhaeng,0,6,0,0,0,1,2,5,2,6,Mixed Commercial / Urban
+939,primary,Primary Arterial,22.0,Ramkhamhaeng Road,1656.4,Lat Phrao 101,0,3,0,0,0,0,2,3,2,3,Arterial / Residential
+1028,secondary,Secondary Arterial,1.2,Pradiphat Road,1418.5,Tao Poon,0,8,0,0,0,0,0,0,0,0,Arterial / Residential
+1039,secondary,Secondary Arterial,5.1,Chakkraphatdiphong Road,1168.1,Sam Yot,0,8,2,2,2,2,8,109,12,113,Transit / Commercial
+1060,secondary,Secondary Arterial,4.5,Krung Kasem Road,416.6,Bangkok,1,7,1,4,1,2,8,170,10,176,Transit / Commercial
+1063,secondary,Secondary Arterial,3.9,Rama V Road,903.0,Chitlada,0,1,1,2,0,0,1,2,2,4,School / Institutional
+1070,primary,Primary Arterial,2.4,Kamphaeng Phet 1 Road,681.5,Phahon Yothin,0,3,0,2,0,0,6,6,6,8,School / Institutional
+1071,primary,Primary Arterial,0.8,,358.2,Kamphaeng Phet,2,1,0,2,3,7,4,44,7,53,Transit / Commercial
+1076,primary,Primary Arterial,0.1,Ratchaphruek Road,255.1,Pho Nimit,1,0,1,1,0,0,0,0,1,1,Transit / Commercial
+1078,secondary,Secondary Arterial,3.2,Charoen Nakhon Road,280.5,Charoen Nakhon,1,4,1,1,5,6,6,9,12,16,Transit / Commercial
+1103,secondary,Secondary Arterial,2.6,Ratchaphruek Road,301.6,Talat Phlu,1,6,1,1,1,3,3,5,5,9,Transit / Commercial
+1112,secondary,Secondary Arterial,3.4,Vibhavadi Rangsit Road,1334.0,Sutthisan,0,2,0,0,1,2,4,5,5,7,Transit / Commercial
+1132,secondary,Secondary Arterial,1.6,Charoen Nakhon Road,279.5,Charoen Nakhon,1,4,1,1,5,6,6,9,12,16,Transit / Commercial
+1188,trunk,Expressway / Trunk,3.0,Borommaratchachonnani Road,3403.6,Taling Chan Junction,0,0,0,0,0,0,0,0,0,0,Arterial / Residential
+1195,secondary,Secondary Arterial,3.3,Charoen Nakhon Road,1781.4,Talat Phlu,0,2,1,1,0,1,4,9,5,11,School / Institutional
+1361,secondary,Secondary Arterial,1.7,Sam Sen Road,1980.0,Sirindhorn,0,6,2,4,5,7,32,86,39,97,Transit / Commercial
+1362,secondary,Secondary Arterial,2.9,Nakhon Chai Si Road,398.6,Sam Sen,1,5,0,0,0,0,2,5,2,5,Transit / Commercial
+1368,secondary,Secondary Arterial,9.8,Phitsanulok Road,1270.2,Chitlada,0,6,3,6,0,1,5,78,8,85,Transit / Commercial
+1408,tertiary,Collector / Local,1.8,Thiam Ruam Mit Road,497.2,Thailand Cultural Centre,1,2,0,1,6,8,8,13,14,22,Transit / Commercial
+1589,secondary,Secondary Arterial,9.5,Chakkraphatdiphong Road,897.7,Sam Yot,0,6,1,3,0,2,135,437,136,442,Transit / Commercial
+1804,primary,Primary Arterial,3.0,On Nut Road,1585.2,Si Nut,0,0,0,1,0,0,1,1,1,2,School / Institutional
+1815,primary,Primary Arterial,1.2,Asok-Din Daeng Road,214.0,Phra Ram 9,1,3,0,0,1,5,20,33,21,38,Transit / Commercial

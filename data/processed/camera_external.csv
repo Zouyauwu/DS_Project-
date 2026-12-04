@@ -1,0 +1,101 @@
+﻿camera_id,name_th,name_en,latitude,longitude,traffy_flood_season_500m,traffy_flood_season_1km,nearest_traffy_flood_m,traffy_flood_week_500m,traffy_flood_week_1km,traffy_traffic_week_500m,traffy_traffic_week_1km,nearest_traffy_traffic_m,flood_risk_tier
+11,ใกล้ซอยราชวิถี-6-ถนนราชวิถี,Traffic Lights near Soi Rajavithi 6 on Rajavithi Road,13.76363,100.54106,11,31,13.4,1,1,4,18,193.1,Medium
+18,แยกสะพานแดง-ด้านถนนทหาร,Saphan Daeng Intersection,13.79339,100.52995,0,2,936.0,0,0,0,2,793.0,Low
+26,แยกบุคคโล-ด้านถนนเจริญนคร,Near Pao Leng Pharmacy on Mahai Sawan Road (Inbound),13.70289,100.48853,5,18,187.2,1,2,2,3,196.2,Low
+32,แยกบางยี่เรือ-ด้านถนนเทอดไท,Bang Yi Rue Intersection on Phetkasem Road,13.72726,100.48711,1,19,322.4,0,0,2,11,278.9,Low
+36,แยกรัชดา-ราชพฤกษ์-ด้านถนนราช,Near the police box and BRT Ratchapruek Station on Ratchapruek Road,13.71497,100.47785,8,34,37.7,0,3,1,3,195.2,High
+68,หน้าธนาคารกรุงเทพ-สาขาวรจัก,In front of bangkokbank Worachak Branch on Worachak Road,13.74928,100.50754,4,45,96.4,0,2,3,18,357.1,High
+70,หน้าธนาคารแห่งประเทศไทย-ถนน,"Near Thanachart Bank Public Company Limited,Branch Bang Khunphrom on Sam Sen Road",13.76855,100.50275,23,38,29.8,1,2,4,7,257.5,High
+75,แยกรัชดา-นราธิวาส-ด้านถนนนรา,Under the overpass on Narathiwas Road,13.70057,100.5413,3,13,337.4,0,0,0,4,589.8,Low
+82,สะพานลอยใกล้ซอยราชปรารภ-3-ถน,Footbridge near Soi Ratchaprarop 3 on Ratchaprarop Road,13.75352,100.54185,8,26,199.0,0,1,9,29,7.9,Medium
+88,แยกจันทน์-สาธุประดิษฐ์-ด้านถ,Chan-Sathu Pradit Intersection Intersection,13.70591,100.52866,7,23,256.9,1,1,5,6,3.9,Medium
+112,แยกเทียมร่วมมิตร(ถนนเทียมร่,near the police box on Thiam Ruam Mit Road,13.76947,100.5729,7,30,67.3,1,2,2,4,336.9,Medium
+118,แยกรัชดา-สุทธิสาร-ด้านถนนสุท,Ratchada-Sutthisan Intersection,13.78979,100.57395,15,36,43.7,1,1,2,5,116.5,High
+119,แยกรัชดา-สุทธิสาร-ด้านถนนรัช,Ratchada-Sutthisan Intersection,13.78971,100.5741,16,36,36.1,1,1,2,5,100.8,High
+120,แยกรัชดา-สุทธิสาร-ด้านถนนสุท,Ratchada-Sutthisan Intersection,13.78968,100.57441,17,36,54.1,1,1,2,5,87.5,High
+123,แยกรัชดา-ลาดพร้าว-ด้านถนนรัช,Central barrier near the police box on Ratchadaphisek Road,13.80536,100.575,4,16,147.8,0,0,1,2,425.4,Low
+124,แยกรัชดา-ลาดพร้าว-ด้านถนนลาด,Central barrier near the police box on Ratchadaphisek Road,13.80558,100.57475,4,15,112.0,0,0,1,2,461.4,Low
+125,แยกรัชดา-ลาดพร้าว-ด้านถนนลาด,Central barrier near the police box on Ratchadaphisek Road,13.80547,100.5751,4,15,151.1,0,0,1,2,423.2,Low
+126,สะพานลอยซอยรัชดาภิเษก-30,Near Soi Lat Phrao 30 on Lat Phrao Road,13.81003,100.57528,4,21,308.4,0,0,0,2,729.0,Medium
+127,สะพานลอยซอยรัชดาภิเษก-30-ใกล้,Near Soi Lat Phrao 30 on Lat Phrao Road,13.81001,100.57511,4,21,293.7,0,0,0,2,721.0,Medium
+135,สะพานลอยหน้าโตโยต้าชัวร์-ถน,Footbridge in front of Toyota Sure on Ratchadaphisek Road,13.82394,100.57316,1,28,371.6,0,0,1,7,370.3,Medium
+136,สะพานลอยใกล้บิ๊กซีเอ็กซ์ตร,Footbridge near Big C Extra Entrance to Soi Lat Phrao 7 on Lat Phrao Road,13.80954,100.56756,1,27,72.8,0,0,1,4,404.6,Medium
+137,สะพานลอยใกล้บิ๊กซีเอ็กซ์ตร,Footbridge near Big C Extra Entrance to Soi Lat Phrao 7 on Lat Phrao Road,13.8094,100.56754,1,27,82.9,0,0,1,4,411.3,Medium
+139,สะพานลอยหน้าโรงเรียนหอวัง-ถ,Footbridge in front of Horwang School on Phahon Yothin Road,13.81817,100.56304,10,46,15.0,0,0,1,7,399.9,High
+141,สะพานลอยหน้าบริษัท-ปตท.-จำกั,Footbridge in front of PTT Public Company Limited near Soi Vibhavadi Rangsit 11 on Vibhavadi Rangsit Road,13.81825,100.55845,22,37,281.9,0,0,0,7,505.9,High
+150,สะพานลอยใกล้-โรงเรียนสามเสน,Footbridge near Samsenwittayalai School on Rama 6 Road,13.78381,100.5346,2,6,222.4,0,0,1,4,385.2,Low
+158,สะพานลอยใกล้ซอยเจริญนคร-46,Footbridge near Soi Charoen Nakhon 46 on Charoen Nakhon Road,13.70981,100.49658,2,7,203.1,0,1,0,5,861.3,Low
+169,สะพานลอยหน้าวัดเสาหิน-ใกล้ซ,Footbridge in front of Wat Sao Hin Near Soi Wong Sawang 3 on Wong Sawang Road,13.81863,100.51776,3,6,407.1,0,0,1,2,421.0,Low
+170,สะพานลอยใกล้โรงพยาบาลวุฒิส,Footbridge near Nawati Somdet Ya Hospital on Phahon Yothin Road,13.78402,100.54611,7,21,249.3,0,1,2,6,29.3,Medium
+176,สะพานลอยหน้าสวนจตุจักร-ถนนพ,Footbridge in front of Chatuchak Park on Phahon Yothin Road,13.80161,100.55333,6,20,64.9,0,2,1,6,433.8,Medium
+177,สะพานลอยหน้าสวนจตุจักร-ถนนพ,Footbridge in front of Chatuchak Park on Phahon Yothin Road,13.80162,100.553,6,20,62.1,0,2,1,6,401.2,Medium
+178,สะพานลอยหน้า-โรงพยาบาลพญาไท,Footbridge in front of PHYATHAI HOSPITAL 2 on Phahon Yothin Road,13.76938,100.54086,15,27,137.1,0,1,2,7,443.4,Medium
+179,สะพานลอยหน้า-โรงพยาบาลพญาไท,Footbridge in front of PHYATHAI HOSPITAL 2 on Phahon Yothin Road,13.76937,100.5407,15,27,126.2,0,1,2,7,431.2,Medium
+186,โครงสร้างป้ายบอกทางขึ้นสะพ,Directional sign to Rama 3 Bridge on Ratchadaphisek Road,13.69827,100.54035,2,11,395.2,0,0,1,4,481.4,Low
+188,สะพานลอยใกล้ซอยพระรามที่-3-ซ,Footbridge near Soi Rama 3 Soi68 on Rama 3 Road,13.7031,100.54591,4,10,18.4,0,0,3,5,31.2,Low
+194,สะพานลอยใกล้ปากซอยคอนแวนต์,Footbridge near Entrance to Soi Convent on South Sathorn Road,13.72369,100.53598,8,39,235.9,0,0,2,18,19.6,High
+196,สะพานลอยหน้าแมคโคร-ถนนนราธิ,Footbridge in front of Makro on Narathiwas Road,13.70981,100.53647,2,14,456.6,0,2,0,5,582.5,Low
+206,สะพานลอยใกล้ซอยนราธิวาสราช,Footbridge near Soi Narathiwas 20 on Narathiwas Road,13.70545,100.53835,5,15,37.8,0,2,0,7,657.6,Low
+211,สะพานลอยใกล้ซอยรัชดาภิเษก-3,Footbridge near Soi Ratchadaphisek 3 on Ratchadaphisek Road,13.76174,100.56672,9,50,371.5,0,3,1,19,390.9,High
+212,สะพานลอยใกล้บิ๊กซีรัชดา-ถนน,Footbridge near Big C Ratchadaphisek on Ratchadaphisek Road,13.76772,100.57165,12,26,290.3,1,2,2,3,193.2,Medium
+215,สะพานลอยใกล้ซอยรัชดาภิเษก-7,Footbridge near Soi Ratchadaphisek 7 on Ratchadaphisek Road,13.77275,100.57328,5,43,44.0,0,2,0,4,592.4,High
+219,สะพานลอยใกล้ซอยรัชดาภิเษก-14,Footbridge near Soi Ratchadaphisek 14 on Ratchadaphisek Road,13.78194,100.57389,15,54,92.3,0,2,1,6,402.4,High
+224,สะพานลอยใกล้ศาลอาญา-ถนน,Footbridge near The Criminal Court on Ratchadaphisek Road,13.81524,100.57553,6,19,71.9,0,1,1,2,426.6,Low
+225,สะพานลอยใกล้ศาลอาญา-ถนนรัชด,Footbridge near The Criminal Court on Ratchadaphisek Road,13.81523,100.57533,6,20,82.5,0,0,1,2,405.1,Medium
+228,หน้า-รพ.กลาง-ถนนหลวง,In front of Klang Hospital on Luang Road,13.74709,100.50944,5,30,35.0,0,1,3,12,57.9,Medium
+230,ปากซอยระนอง2-ถนนพระรามที่-5,Entrance to Soi Ranong 2 on Rama 5 Road,13.78793,100.52695,1,2,394.5,0,0,0,1,683.9,Low
+233,ตรงข้ามพระตำหนักจิตรลดารโห,Opposite Chitralada Palace on Rama 5 Road,13.76967,100.51695,0,4,562.5,0,1,0,2,573.6,Low
+239,สะพานลอยใกล้-รร.เตรียมอุดมศึ,Footbridge near Triamudomsuksa School on Phayathai Road,13.73985,100.52987,1,12,473.4,0,0,0,10,745.0,Low
+250,สะพานลอยใกล้ซอยเพชรบุรี-38-ถน,Footbridge near Soi Phetchaburi 38 on Phetchaburi Road,13.74854,100.56598,12,48,25.1,0,1,8,17,166.6,High
+251,สะพานลอยใกล้วัดดิสหงษาราม-ถ,Footbridge near Dishongsaram Temple on Phetchaburi Road,13.74985,100.55148,15,30,99.1,0,1,4,8,131.9,Medium
+256,สะพานลอยใกล้ซอยเพชรบุรี-27-ถน,Footbridge near Soi Phetchaburi 27 on Phetchaburi Road,13.74953,100.54403,8,29,33.2,0,0,7,19,205.8,Medium
+277,ทางแยกอ.ชัยสมรภูมิ,Footbridge near Soi Rang Nam on Phayathai Road,13.76429,100.53867,14,29,172.0,1,1,5,15,79.9,Medium
+301,แยกอู่ทองนอก,Aoo Tong Nok Intersection,13.77215,100.50944,0,13,580.6,0,2,2,4,422.6,Low
+332,แยกราชวัตร,Rat Cha Wat Intersection,13.77951,100.52231,2,8,189.9,0,1,0,4,664.4,Low
+363,แยกเขตดุสิต,Khatdusit Intersection,13.77652,100.52067,2,7,468.4,1,1,1,2,287.7,Low
+370,แยกเทเวศน์,Thewet Intersection,13.76962,100.50368,7,31,119.0,1,2,4,6,185.9,Medium
+371,แยกเทเวศน์,Thewet Intersection,13.76951,100.50385,8,31,97.6,1,2,4,6,182.5,Medium
+395,แยกเสาชิงช้า,Sao Chingcha Intersection,13.7517,100.50174,29,59,188.1,2,4,8,20,168.8,High
+411,แนวถนนพระอาทิตย์-2,Phra Athit Road,13.76318,100.4949,8,60,250.9,0,2,0,8,605.8,High
+412,แนวถนนพระอาทิตย์-2,Phra Athit Road,13.76319,100.49491,8,60,249.4,0,2,0,8,606.2,High
+413,แนวถนนตะนาว-1,Tanao Road,13.75318,100.49848,26,61,26.5,1,3,8,20,264.9,High
+414,บริเวณใต้สะพานพุทธ,Below/Under Phra Phuttha Yodfa Bridge (Memorial Bridge),13.74018,100.49792,5,41,180.2,0,1,1,7,306.7,High
+432,ทางแยกสามย่าน,Pathum Wan Intersection,13.73258,100.52896,9,38,202.2,0,0,4,17,61.7,High
+500,ทางแยกมิตรสัมพันธ์,Pra Tu Num Intersection,13.75001,100.54103,6,21,82.1,0,1,10,22,100.3,Medium
+529,จุดตัดถนนพุทธมณฑลสาย2-ฝั่งขา,Henri Dunant Intersection,13.78462,100.39461,1,7,408.0,0,0,1,1,220.7,Low
+542,ทางแยกหลังสวน,Chit Lom Intersection,13.73428,100.54219,8,29,25.1,2,2,4,16,385.9,Medium
+546,แยกพาณิชยการ,Panichayakarn junction,13.76319,100.51342,8,19,31.1,0,2,3,5,359.1,Low
+556,แยกวชิระ,Vajira Intersection,13.78123,100.50988,7,14,375.3,0,0,1,3,12.7,Low
+569,แยกจ.ป.ร.-1,Jor Por Ror Intersection,13.75996,100.50763,7,53,186.9,1,4,2,15,34.3,High
+572,ทางคู่ขนานลอยฟ้า-บรมราชชนนี(,Borommaratchachonnani Elevated Parallel Road,13.78583,100.46178,4,17,186.9,1,1,0,0,1247.6,Low
+576,แยกบางลำพู,Bang Lamphu Intersection,13.76216,100.4983,30,63,118.5,1,3,3,10,292.4,High
+595,แยกบ้านแขก,Ban Khaek Juncion,13.73075,100.49476,11,35,109.6,0,0,2,12,67.5,High
+599,แยกสุรศักดิ์,Surasak Intersection,13.72309,100.51926,12,25,68.6,0,0,5,19,385.5,Medium
+603,แยกสีลม-นราธิวาส,Silom-Naradhiwas Intersection,13.7262,100.52797,8,51,191.9,0,0,6,26,146.0,High
+604,แยกสีลม-นราธิวาส,Silom-Naradhiwas Intersection,13.72629,100.52776,8,49,186.6,0,0,6,25,132.7,High
+619,ทางแยกอังรีดูนังค์,Pathum Wan Intersection,13.73104,100.53356,17,42,100.9,0,2,12,20,164.9,High
+630,แยกเกษะโกมล,Gesagomon Intersection,13.78334,100.5244,2,6,185.8,0,0,0,3,783.6,Low
+913,แยกเอส-เอ-บี,S.A.B. Intersection,13.74563,100.50571,10,47,168.3,0,2,2,16,313.3,High
+915,วงเวียนใหญ่,Wong Wian Yai Roundabout,13.72639,100.49213,11,26,100.9,0,1,5,14,17.0,Medium
+938,รามคำแหง-พระราม-9,Ramkhamhaeng - Rama 9,13.74761,100.60591,5,16,55.0,0,0,8,21,41.2,Low
+939,แยกมหาดไทย,Mahatthai Intersection,13.76061,100.62467,35,48,83.1,0,1,0,11,572.3,High
+1028,แยกสะพานแดง,Red Bridge Intersection,13.79343,100.52996,0,2,935.1,0,0,0,2,796.5,Low
+1039,ใกล้สะพานนริศดำรัส-คลองมหาน,Near the police box on Rama 4 Road (Inbound),13.75485,100.50949,4,43,194.4,0,2,2,15,423.7,High
+1060,หน้าโรงเรียนสายปัญญา-ถนนกรุ,"In front of Sai Panya School, Krung Kasem Road",13.74295,100.51573,7,30,169.0,0,0,1,14,325.3,Medium
+1063,ตรงข้ามพระตำหนักจิตรลดารโห,Opposite Chitralada Palace,13.76964,100.51698,0,4,566.0,0,1,0,2,575.0,Low
+1070,สะพานลอยใกล้ซอยพหลโยธิน-18-2-ถ,Footbridge near Soi Phahon Yothin 18/2 on Phahon Yothin Road,13.8085,100.55705,5,35,50.8,0,0,0,5,671.0,High
+1071,แยกกำแพงเพชร-ด้านถนนพหลโยธิ,Central barrier near Soi Phahon Yothin 18 on Kamphaeng Phet Road,13.79787,100.5512,7,25,20.2,2,3,1,5,448.4,Medium
+1076,สะพานลอยใกล้ซอยเทอดไท-21-ถนนร,Footbridge near Soi Thoet Thai 21 on Ratchaphruek Road,13.71838,100.48378,8,28,292.3,0,1,2,9,469.2,Medium
+1078,สะพานลอยหน้าวัดสุวรรณ-ตรงข้,The flyover in front of Wat Suwan,13.72394,100.50904,6,19,114.7,0,1,3,13,77.8,Low
+1103,แยกรัชดา-ราชพฤกษ์-ด้านถนนรัช,17/5000 Ratchada-Ratchaphruek Intersection,13.71564,100.47907,10,36,91.5,0,3,1,3,262.6,High
+1112,แยกสุทธิสาร(ถนนวิภาวดีรังสิ,Sutthisan Intersection,13.78924,100.56173,4,24,69.3,0,0,3,4,139.5,Medium
+1132,สะพานลอยหน้าวัดสุวรรณ-ตรงข้,The flyover in front of Wat Suwan,13.72395,100.50916,6,19,118.5,0,1,3,13,75.6,Low
+1188,จุดตัดถนนพุทธมณฑลสาย2-ฝั่งขา,Ratchathewi Intersection,13.78288,100.40926,0,5,556.6,0,0,0,0,1805.7,Low
+1195,แยกบุคคโล(ถนนมไหสวรรค์ขาเข้,Near the police box on Mahai Sawan Road (Inbound),13.70319,100.48865,6,18,204.7,1,2,2,5,206.9,Low
+1361,หน้าธนาคารแห่งประเทศไทย-ถนน,In front of The Bank of Thailand: BOT on Sam Sen Road,13.76854,100.50265,22,38,36.1,1,2,4,7,249.4,High
+1362,แยกสามเสน,Nakhon Chai Si Intersection,13.77619,100.52839,2,4,251.1,0,0,1,2,375.0,Low
+1368,แยกพาณิชยการ,Lan Phra Rup Intersection,13.76317,100.51347,8,18,28.8,0,2,3,5,357.9,Low
+1408,แยกเทียมร่วมมิตร,Central barrier in front of Cyber World Tower on Thiam Ruam Mit Road,13.76938,100.57331,6,28,93.2,1,2,2,4,330.5,Medium
+1589,แยกแม้นศรี,Maen Si Intersection,13.75196,100.50886,4,48,49.3,0,3,1,17,297.9,High
+1804,ปากซอยอ่อนนุข-33,On Nut Road,13.71021,100.62955,3,9,288.1,0,0,0,1,735.6,Low
+1815,แยกพระราม-9,Rama 9 Intersection,13.75599,100.56481,25,50,35.1,1,2,8,29,10.8,High
